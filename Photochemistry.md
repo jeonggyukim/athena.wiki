@@ -2,7 +2,7 @@
 
 Photochemistry handles gas thermodynamics and chemistry of gas (source terms appearing in the right-hand side of the energy equation and the continuity equations for chemical species) and is essential to realistic modeling of the multiphase ISM (see Section 2 of [Kim et al. (2023)](https://ui.adsabs.harvard.edu/abs/2023ApJS..264...10K/abstract) for concise introduction to this subject). It is most useful when coupled to radiation modules like ray tracing, but it should be available for use without direct radiation transfer or with approximate treatment of radiation field, such as constant background combined with local shielding approximation.
 
-Currently, the following derived classes of `Photochemistry` is implemented.
+Currently, the following derived class of `Photochemistry` is implemented.
 
 - `PhotochemistrySimple` : hydrogen only photochemistry as described in [Kim et al. (2017)](https://ui.adsabs.harvard.edu/abs/2017ApJ...851...93K/abstract)
 
